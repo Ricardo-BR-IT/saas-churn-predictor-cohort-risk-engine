@@ -1,0 +1,28 @@
+{
+  "slug": "saas-churn-predictor-cohort-risk-engine",
+  "name": "SaaS-Churn-Predictor-Cohort-Risk-Engine",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps & Customer Success",
+  "pitch_summary": "Calculates real-time churn risk scores by correlating HubSpot deal engagement data with external usage-based telemetry, triggering automated 'at-risk' playbooks when usage velocity drops below cohort-specific thresholds.",
+  "price_display": "$149/mo",
+  "actions": [
+    "compute_churn_risk_score",
+    "sync_usage_telemetry_to_deal",
+    "trigger_at_risk_playbook"
+  ],
+  "sample_payload": {
+    "deal_id": "987654321",
+    "last_30d_active_users": 42,
+    "feature_adoption_rate": 0.68,
+    "support_ticket_volume": 3,
+    "contract_renewal_date": "2025-12-31",
+    "is_usage_velocity_declining": true
+  },
+  "scopes": [
+    "crm.objects.deals.read",
+    "crm.objects.deals.write",
+    "crm.objects.contacts.read",
+    "timeline.events.write"
+  ],
+  "payment_url": "https://buy.stripe.com/aFaeVfbsl3lU2pS9sf9MY1h"
+}
